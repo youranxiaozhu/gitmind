@@ -1,0 +1,40 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "gitmind"
+version = "1.0.0"
+description = "AI-powered Git commit message generator using Google Gemini"
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.10"
+authors = [
+    {name = "ZhuChaojie"},
+]
+keywords = ["git", "commit", "ai", "gemini", "conventional-commits"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Environment :: Console",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Software Development :: Version Control :: Git",
+]
+dependencies = [
+    "google-generativeai>=0.5.0",
+]
+
+[project.scripts]
+gitmind = "gitmind.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/ZhuChaojie/gitmind"
+Repository = "https://github.com/ZhuChaojie/gitmind"
+Issues = "https://github.com/ZhuChaojie/gitmind/issues"
+
+[tool.setuptools.packages.find]
+include = ["gitmind*"]
